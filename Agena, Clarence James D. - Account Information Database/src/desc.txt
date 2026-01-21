@@ -1,0 +1,80 @@
+Clarence James D. Agena
+IT 2105
+
+CS 211 – OOP
+Final Project
+Java CRUD System
+Theme: Account Information Database
+Short Description: Put all of you Social Accounts in one site.
+
+System UI:
+1. Insert Social Profile
+2. Update Social Profile
+3. Search Social Profile
+6. Delete Social Profile
+7. Exit and Save
+
+Insert Social Profile
+Insert a new profile in the system. Can add any social profile from different social apps.
+Consist of:
+Social Media Type – for example Facebook, Twitter, Google Account, etc.
+Username: - username of profile
+Password: - password set by the user.
+Social Name or ID (Optional) – can be set if the social app has one.
+Example
+Social Media Type: Twitter
+Username: Matso@example.com
+Password: MatsoPassword123
+ID: @HappyBunny123
+The profile will be logged and given an ID Number for easy search or Update of Record
+
+Update Social Profile
+Can update a current profile stored in the database. Will be logged in the Profile Log
+Example
+Enter ID Number:
+Insert New Social Media Type
+Insert New Username:
+Insert New Password:
+Insert New Social Name:
+Search Social Profile
+Search a specific profile in the database
+Example
+Enter ID Number you want to search:
+
+Display Social Profile
+Will display all social profile in the database
+Example
+--------------------------
+ID Number: 1
+Social Media Type:
+Username:
+Password:
+Social Name:
+---------------------------
+Below is the other profiles
+Profile Logs
+Stores any interactions that is created, updated, or deleted
+Example
+--------------------------------------
+A profile has been added
+ID Number: 1
+SMT: Twitter
+Social Name: Happy Bunny
+------------------------------------
+A profile has been updated
+ID Number: 1 (cannot be changed)
+SMT: Twitter
+Social Name: Sad Bunny
+------------------------------------
+A profile has been deleted
+ID Number:
+SMT: Twitter
+Social Name: Sad Bunny
+----------------------------------
+Delete Social Profile
+Deletes a profile in the database
+Example
+Insert ID you want to Delete:
+
+Exit and Save
+Exits and Save the profile
